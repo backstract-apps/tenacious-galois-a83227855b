@@ -1,0 +1,5 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: env-configmap-coll-9c3a88828dae40968ed21b45335caba2
+  namespace: apps-prod
